@@ -1,0 +1,35 @@
+city,region,type,merged_from,highlights,transport_hn,transport_hcm,lodging_per_night,food_per_day,activity_per_day,source_note
+Hà Nội,Đồng bằng sông Hồng,Thành phố,Giữ nguyên,Hồ Gươm; Phố cổ; Hương Sơn; Ba Vì,100000,2200000,600000,250000,200000,Ước tính mẫu - cần tra lại
+TP.HCM,Đông Nam Bộ,Thành phố,Bình Dương + TP.HCM + Bà Rịa - Vũng Tàu,Sài Gòn; Vũng Tàu; Côn Đảo; Long Hải,2200000,100000,650000,280000,250000,Ước tính mẫu - cần tra lại
+Hải Phòng,Đồng bằng sông Hồng,Thành phố,Hải Dương + Hải Phòng,Cát Bà; Đồ Sơn; Côn Sơn - Kiếp Bạc,300000,2600000,550000,230000,200000,Ước tính mẫu - cần tra lại
+Đà Nẵng,Nam Trung Bộ,Thành phố,Quảng Nam + Đà Nẵng,Bà Nà Hills; Hội An; Mỹ Sơn; Cù Lao Chàm,2000000,1900000,600000,250000,250000,Ước tính mẫu - cần tra lại
+Cần Thơ,Tây Nam Bộ,Thành phố,Cần Thơ + Sóc Trăng + Hậu Giang,Chợ nổi Cái Răng; Bến Ninh Kiều; Cồn Sơn,2400000,400000,450000,200000,150000,Ước tính mẫu - cần tra lại
+Huế,Bắc Trung Bộ,Thành phố,Giữ nguyên,Đại Nội; Lăng tẩm; Sông Hương; Lăng Cô,1900000,2000000,450000,200000,200000,Ước tính mẫu - cần tra lại
+Tuyên Quang,Đông Bắc Bộ,Tỉnh,Hà Giang + Tuyên Quang,Cao nguyên đá Đồng Văn; Hồ Na Hang; Quản Bạ,500000,3000000,350000,200000,150000,Ước tính mẫu - cần tra lại
+Lào Cai,Tây Bắc Bộ,Tỉnh,Yên Bái + Lào Cai,Sa Pa; Fansipan; Mù Cang Chải; Bắc Hà,600000,3000000,500000,250000,250000,Ước tính mẫu - cần tra lại
+Thái Nguyên,Đông Bắc Bộ,Tỉnh,Bắc Kạn + Thái Nguyên,Hồ Ba Bể; Đồi chè Tân Cương; Hồ Núi Cốc,250000,2800000,350000,180000,120000,Ước tính mẫu - cần tra lại
+Phú Thọ,Đông Bắc Bộ,Tỉnh,Vĩnh Phúc + Hòa Bình + Phú Thọ,Đền Hùng; Tam Đảo; Mai Châu; Hồ Hòa Bình,250000,2700000,400000,200000,150000,Ước tính mẫu - cần tra lại
+Bắc Ninh,Đồng bằng sông Hồng,Tỉnh,Bắc Giang + Bắc Ninh,Chùa Bút Tháp; Dân ca Quan họ; Tây Yên Tử,200000,2700000,400000,200000,120000,Ước tính mẫu - cần tra lại
+Hưng Yên,Đồng bằng sông Hồng,Tỉnh,Thái Bình + Hưng Yên,Phố Hiến; Biển Đồng Châu; Nhãn lồng,200000,2700000,350000,180000,120000,Ước tính mẫu - cần tra lại
+Ninh Bình,Đồng bằng sông Hồng,Tỉnh,Hà Nam + Nam Định + Ninh Bình,Tràng An; Tam Cốc - Bích Động; Cúc Phương; Phủ Dầy,300000,2300000,450000,200000,200000,Ước tính mẫu - cần tra lại
+Quảng Ninh,Đông Bắc Bộ,Tỉnh,Giữ nguyên,Vịnh Hạ Long; Cô Tô; Vân Đồn; Yên Tử,400000,3200000,700000,300000,400000,Ước tính mẫu - cần tra lại
+Cao Bằng,Đông Bắc Bộ,Tỉnh,Giữ nguyên,Thác Bản Giốc; Động Ngườm Ngao; Hồ Thang Hen,600000,3200000,350000,200000,150000,Ước tính mẫu - cần tra lại
+Lạng Sơn,Đông Bắc Bộ,Tỉnh,Giữ nguyên,Mẫu Sơn; Động Tam Thanh; Chợ Đông Kinh,300000,3000000,350000,200000,120000,Ước tính mẫu - cần tra lại
+Lai Châu,Tây Bắc Bộ,Tỉnh,Giữ nguyên,Đèo Ô Quy Hồ; Sìn Hồ; Cột cờ Lũng Pô,700000,3400000,350000,200000,150000,Ước tính mẫu - cần tra lại
+Điện Biên,Tây Bắc Bộ,Tỉnh,Giữ nguyên,Đồi A1; Hầm Đờ Cát; Hồ Pá Khoang,1200000,3200000,350000,200000,150000,Ước tính mẫu - cần tra lại
+Sơn La,Tây Bắc Bộ,Tỉnh,Giữ nguyên,Mộc Châu; Tà Xùa; Thủy điện Sơn La,500000,3000000,400000,200000,150000,Ước tính mẫu - cần tra lại
+Thanh Hóa,Bắc Trung Bộ,Tỉnh,Giữ nguyên,Biển Sầm Sơn; Pù Luông; Thành Nhà Hồ,400000,2000000,450000,200000,150000,Ước tính mẫu - cần tra lại
+Nghệ An,Bắc Trung Bộ,Tỉnh,Giữ nguyên,Biển Cửa Lò; Quê Bác Kim Liên; Pù Mát,500000,1900000,400000,200000,150000,Ước tính mẫu - cần tra lại
+Hà Tĩnh,Bắc Trung Bộ,Tỉnh,Giữ nguyên,Biển Thiên Cầm; Ngã ba Đồng Lộc; Vũ Quang,550000,1900000,400000,200000,130000,Ước tính mẫu - cần tra lại
+Quảng Trị,Bắc Trung Bộ,Tỉnh,Quảng Bình + Quảng Trị,Phong Nha - Kẻ Bàng; Đồng Hới; Thành cổ Quảng Trị,1300000,1900000,450000,200000,300000,Ước tính mẫu - cần tra lại
+Quảng Ngãi,Nam Trung Bộ,Tỉnh,Kon Tum + Quảng Ngãi,Đảo Lý Sơn; Măng Đen; Mỹ Khê,2000000,1500000,400000,200000,200000,Ước tính mẫu - cần tra lại
+Gia Lai,Tây Nguyên,Tỉnh,Bình Định + Gia Lai,Quy Nhơn; Kỳ Co - Eo Gió; Biển Hồ; Phố núi Pleiku,2100000,1400000,500000,230000,250000,Ước tính mẫu - cần tra lại
+Khánh Hòa,Nam Trung Bộ,Tỉnh,Khánh Hòa + Ninh Thuận,Nha Trang; Cam Ranh; Vịnh Vĩnh Hy; Vườn nho Ninh Thuận,2500000,1500000,600000,280000,350000,Ước tính mẫu - cần tra lại
+Lâm Đồng,Tây Nguyên,Tỉnh,Lâm Đồng + Đắk Nông + Bình Thuận,Đà Lạt; Mũi Né; Phan Thiết; Công viên địa chất Đắk Nông,2400000,1400000,500000,250000,200000,Ước tính mẫu - cần tra lại
+Đắk Lắk,Tây Nguyên,Tỉnh,Đắk Lắk + Phú Yên,Buôn Ma Thuột; Gành Đá Dĩa; Hồ Lắk; Bãi Xép,2300000,1500000,400000,200000,200000,Ước tính mẫu - cần tra lại
+Đồng Nai,Đông Nam Bộ,Tỉnh,Bình Phước + Đồng Nai,Vườn quốc gia Cát Tiên; Núi Bà Rá; Hồ Trị An,2200000,200000,450000,220000,200000,Ước tính mẫu - cần tra lại
+Tây Ninh,Đông Nam Bộ,Tỉnh,Long An + Tây Ninh,Núi Bà Đen; Tòa Thánh Cao Đài; Hồ Dầu Tiếng,2300000,250000,400000,200000,150000,Ước tính mẫu - cần tra lại
+Vĩnh Long,Tây Nam Bộ,Tỉnh,Bến Tre + Vĩnh Long + Trà Vinh,Cù lao An Bình; Xứ dừa Bến Tre; Biển Ba Động,2400000,300000,350000,180000,150000,Ước tính mẫu - cần tra lại
+Đồng Tháp,Tây Nam Bộ,Tỉnh,Tiền Giang + Đồng Tháp,Vườn quốc gia Tràm Chim; Làng hoa Sa Đéc; Chợ nổi Cái Bè,2400000,250000,350000,180000,130000,Ước tính mẫu - cần tra lại
+Cà Mau,Tây Nam Bộ,Tỉnh,Bạc Liêu + Cà Mau,Mũi Cà Mau; Đất Mũi; Nhà công tử Bạc Liêu; Rừng U Minh,2700000,600000,400000,200000,150000,Ước tính mẫu - cần tra lại
+An Giang,Tây Nam Bộ,Tỉnh,Kiên Giang + An Giang,Phú Quốc; Hà Tiên; Núi Sam Châu Đốc; Rừng tràm Trà Sư,3200000,1800000,800000,320000,350000,Ước tính mẫu - cần tra lại
